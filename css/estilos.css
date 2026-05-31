@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* contenedor para centrar el contenido */
+.contenedor {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* cabecera del sitio */
+.cabecera {
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.cabecera .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* menu de navegacion */
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.menu a:hover {
+    background-color: #34495e;
+}
+
+.menu a.activo {
+    background-color: #1abc9c;
+}
+
+/* contenido principal */
+.contenido {
+    padding: 30px 0;
+}
+
+/* seccion de presentacion */
+.presentacion {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.foto-perfil {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background-color: #1abc9c;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 50px;
+    flex-shrink: 0;
+}
+
+.foto-perfil img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.texto-presentacion {
+    flex: 1;
+    min-width: 250px;
+}
+
+.texto-presentacion h2 {
+    color: #2c3e50;
+    margin-bottom: 6px;
+}
+
+.subtitulo {
+    color: #7f8c8d;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+/* bloques generales */
+.bloque {
+    background-color: #fff;
+    padding: 20px 25px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.bloque h2, .bloque h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.lista-info {
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+/* rejilla del catalogo de hobbies */
+.rejilla {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.tarjeta {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #1abc9c;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.tarjeta h3 {
+    color: #2c3e50;
+    margin-bottom: 8px;
+    text-transform: capitalize;
+}
+
+/* formulario de contacto */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.campo input, .campo textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.campo input:focus, .campo textarea:focus {
+    outline: none;
+    border-color: #1abc9c;
+}
+
+.boton {
+    background-color: #1abc9c;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    align-self: flex-start;
+    transition: background 0.2s;
+}
+
+.boton:hover {
+    background-color: #16a085;
+}
+
+/* alertas para confirmacion o error */
+.alerta {
+    padding: 12px 18px;
+    border-radius: 5px;
+    margin-bottom: 18px;
+    font-weight: bold;
+}
+
+.alerta-ok {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.alerta-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* pie de pagina */
+.pie {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    text-align: center;
+    padding: 18px 0;
+    margin-top: 30px;
+    font-size: 13px;
+}
+
+.pie p {
+    margin: 3px 0;
+}
+
+/* ajustes para pantallas pequenas */
+@media (max-width: 600px) {
+    .cabecera .contenedor {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .menu ul {
+        gap: 10px;
+    }
+
+    .presentacion {
+        flex-direction: column;
+        text-align: center;
+    }
+}
